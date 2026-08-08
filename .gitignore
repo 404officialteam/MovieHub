@@ -1,0 +1,7 @@
+database/moviehub.sqlite
+uploads/posters/*
+uploads/banners/*
+uploads/avatars/*
+!.gitkeep
+*.log
+.DS_Store

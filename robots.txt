@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /app/
+Allow: /
+
+Sitemap: http://localhost:8000/sitemap.xml

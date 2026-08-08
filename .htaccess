@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # SEO Pretty URLs
+    RewriteRule ^movie/([a-zA-Z0-9-]+)/?$ index.php?page=movie&slug=$1 [L,QSA]
+    RewriteRule ^watch/([a-zA-Z0-9-]+)/?$ index.php?page=watch&slug=$1 [L,QSA]
+    RewriteRule ^category/([a-zA-Z0-9-]+)/?$ index.php?page=category&slug=$1 [L,QSA]
+    RewriteRule ^search/?$ index.php?page=search [L,QSA]
+    RewriteRule ^admin/?$ index.php?page=admin-dashboard [L,QSA]
+
+    # Serve existing files & directories directly
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . index.php [L]
+</IfModule>
